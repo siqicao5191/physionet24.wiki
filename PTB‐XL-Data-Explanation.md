@@ -14,9 +14,8 @@ In the WFDB-format every ECG is represented by a tuple of two files, a **dat-fil
 * An scp code is a dict of {diagnose : likelihood} pairs.
 
 ## Data Acquisition 
-The waveform data was automatically trimmed to 10 seconds segments. The original sampling frequency was 400 Hz.
-
-12 leads means (I,II,III,aVL,aVR,aVF,V1–V6).
+1. The waveform data was automatically trimmed to 10 seconds segments. The original sampling frequency was 400 Hz.
+2. 12 leads means (I,II,III,aVL,aVR,aVF,V1–V6).
 
 
 
