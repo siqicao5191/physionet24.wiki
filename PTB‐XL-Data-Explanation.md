@@ -1,5 +1,7 @@
 ## Important Reference (Read this first)
-https://physionet.org/content/ptb-xl/1.0.3/records100/#files-panel 
+Download with wget for 3.0GB full data: https://physionet.org/content/ptb-xl/1.0.3/records100/#files-panel 
+
+If you are not clear about data fields and their meanings, read: https://www.nature.com/articles/s41597-020-0495-6
 
 ## What is WFDB format?
 In the WFDB-format every ECG is represented by a tuple of two files, a **dat-file** containing the binary raw data and a corresponding **header file** with same name and hea-extension. 
