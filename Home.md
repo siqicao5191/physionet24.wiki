@@ -4,3 +4,7 @@
 ## Communication
 1. [Email Corpus](https://github.com/sikicode/physionet24/wiki/Email-Corpus)
 ## Timeline
+Task1: Img -> through Denoise -> denoised img2 -> SNR evaluation-> 12x5000 signal （25-27 days）
+
+Task2: Classification from either signal or denoised img 
+   - 有模型，需要integration
