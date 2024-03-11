@@ -7,7 +7,7 @@
 ## Timeline
 Task1: Img -> through Denoise -> denoised img2 -> SNR evaluation-> 12x5000 signal （25-27 days）
 
-Ground Truth
+Ground Truth generator command:
 
 `python gen_ecg_images_from_data_batch.py -i input_file -o output_file -se 10 --store_text_bounding_box --bbox --random_grid_present 0 --random_add_header 0 `
 
