@@ -4,12 +4,8 @@
 ### 2. [engauge-digitizer](https://markummitchell.github.io/engauge-digitizer/)
 * Pros:
 * Cons:
-### 3. [windig](https://www.unige.ch/sciences/chifi/cpb/windig.html) (Windows OS Only)
-* Pros:
-* Cons:
-### 4. [nih-image](https://imagej.net/nih-image/)
-* Pros:
-* Cons:
+### 3. ~~[windig](https://www.unige.ch/sciences/chifi/cpb/windig.html)~~ (Windows OS Only)
+### 4. ~~[nih-image](https://imagej.net/nih-image/)~~ (Macintosh Only, doesn't support PNG)
 
 ### Reference
 - https://archive.physionet.org/physiotools/digitizing/
