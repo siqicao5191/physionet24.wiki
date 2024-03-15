@@ -3,7 +3,7 @@
 
 - [Tutorial: Time Series WFDB Waveform ECG -> Png ECG Images Generation in one Batch](https://github.com/sikicode/physionet24/wiki/Generate-ECG-Png-Images-in-a-Singel-Batch-from-PTB%E2%80%90XL-WFDB-format-ECG-Time-Series-files)
 ## PNG Digitizer
-- [Existing Tools to Convert 500Hz 10s ECG PNG to 12x5000 Vector](https://github.com/sikicode/physionet24/wiki/Existing-Tools-to-convert-ECG-vectors-from-PNG-images)
+- [Existing Tools to Convert 500Hz 10s ECG PNG to 12x5000 Vector](https://github.com/sikicode/physionet24/wiki/Existing-Tools-to-Convert-500Hz-10s-ECG-PNG-to-12x5000-Vector)
 ## Communication
 - [Email Corpus](https://github.com/sikicode/physionet24/wiki/Email-Corpus)
 ## Timeline
